@@ -4,10 +4,10 @@
 
 Most market dashboards report numbers. VANTAGE shows *mood*. Real prices stream in from live markets and drive the entire page: the colours, the motion, even how fast it breathes shift with how the market is feeling right now — confident, steady, or nervous.
 
-<!-- Screenshot -->
-<p align="center">
-  <img src="docs/screenshot.png" alt="VANTAGE — live markets intelligence" width="100%">
-</p>
+### IT IS LIVE:
+https://vantage-sand.vercel.app/
+
+<img width="588" height="430" alt="image" src="https://github.com/user-attachments/assets/b240db38-b786-42e2-a5c0-6db34170181f" />
 
 ---
 
